@@ -1,0 +1,17 @@
+{
+  "network": "Monad Mainnet",
+  "chainId": 143,
+  "contract": "StakeQuickEarnQuick",
+  "address": "0x825eCCd2Df16CA272250134F66511AddCacAa4B9",
+  "quickToken": "0x6d42eFC8B2EC16cC61B47BfC2ABb38D570Faabb5",
+  "rewardRate": "100000000000000000",
+  "deployer": "0x862345b87b44E71910e1F48aA4BD58DB600e4BEd",
+  "timestamp": "2025-12-22T15:24:29.623Z",
+  "parameters": {
+    "minStake": "1000000000000000000",
+    "maxStake": "1000000000000000000000",
+    "lockPeriod": "31536000",
+    "earlyWithdrawPenalty": "10",
+    "compoundBonus": "1"
+  }
+}

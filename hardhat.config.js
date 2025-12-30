@@ -15,6 +15,20 @@ module.exports = {
         settings: {
           optimizer: { enabled: true, runs: 999999 }
         }
+      },
+      {
+        version: "0.8.19",
+        settings: {
+          optimizer: { enabled: true, runs: 200 },
+          viaIR: true
+        }
+      },
+      {
+        version: "0.8.20",
+        settings: {
+          optimizer: { enabled: true, runs: 200 },
+          viaIR: true
+        }
       }
     ]
   },

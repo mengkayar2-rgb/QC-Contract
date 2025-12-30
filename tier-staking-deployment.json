@@ -1,0 +1,45 @@
+{
+  "network": "monadMainnet",
+  "chainId": 143,
+  "deployer": "0x862345b87b44E71910e1F48aA4BD58DB600e4BEd",
+  "timestamp": "2025-12-23T17:45:28.747Z",
+  "contracts": {
+    "TierStaking": "0x0D2e15c7b637F59E8D01ED5Ae4DEf1390D45f644"
+  },
+  "config": {
+    "quickToken": "0x6d42eFC8B2EC16cC61B47BfC2ABb38D570Faabb5",
+    "lockPeriod": "7 days",
+    "tiers": {
+      "0": {
+        "minStake": "0",
+        "weight": 0,
+        "guaranteed": false
+      },
+      "1": {
+        "minStake": "100",
+        "weight": 1,
+        "guaranteed": false
+      },
+      "2": {
+        "minStake": "500",
+        "weight": 2,
+        "guaranteed": false
+      },
+      "3": {
+        "minStake": "2000",
+        "weight": 5,
+        "guaranteed": false
+      },
+      "4": {
+        "minStake": "5000",
+        "weight": 10,
+        "guaranteed": false
+      },
+      "5": {
+        "minStake": "10000",
+        "weight": 20,
+        "guaranteed": true
+      }
+    }
+  }
+}

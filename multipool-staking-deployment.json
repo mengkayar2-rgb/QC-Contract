@@ -1,0 +1,28 @@
+{
+  "network": "monadMainnet",
+  "chainId": "143",
+  "contracts": {
+    "MultiPoolStaking": "0xf9970CaEDa74C8372BdA4E7f8831E362A972fCe7",
+    "RewardToken": "0x8002f04f9BDAE352eA3155B8Da985319c225dc75",
+    "StakingToken": "0xE60F34d23A15B3bB21a60Db26955002F18ef7777"
+  },
+  "admin": "0xD0182EB7139dB53194A143a0D64F4B445bfd83bA",
+  "pools": [
+    {
+      "poolId": 0,
+      "name": "Stake gMONIC → Earn gMONIC",
+      "stakingToken": "0xE60F34d23A15B3bB21a60Db26955002F18ef7777",
+      "rewardToken": "0x8002f04f9BDAE352eA3155B8Da985319c225dc75",
+      "allocPoint": 1000,
+      "rewardPerBlock": "10000000000000000",
+      "lockDuration": "7 days (604800 seconds)"
+    }
+  ],
+  "parameters": {
+    "startBlock": 45464058,
+    "rewardPerBlock": "10000000000000000",
+    "rewardPerBlockFormatted": "0.01 gMONIC"
+  },
+  "deployedAt": "2025-12-30T16:56:25.374Z",
+  "deployer": "0x862345b87b44E71910e1F48aA4BD58DB600e4BEd"
+}

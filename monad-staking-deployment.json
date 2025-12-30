@@ -1,0 +1,29 @@
+{
+  "network": "monadMainnet",
+  "chainId": "143",
+  "contracts": {
+    "MonadStaking": "0x5ef9Ab66E17b2faF115181375f0d36693d903b2C",
+    "wMON": "0x7A3aD02f5c56BAdFbaCd3774B64Ebe39781B0df9"
+  },
+  "admin": "0xD0182EB7139dB53194A143a0D64F4B445bfd83bA",
+  "pools": [
+    {
+      "poolId": 0,
+      "name": "Stake MON → Earn wMON",
+      "stakingToken": "Native MON (address(0))",
+      "rewardToken": "wMON",
+      "rewardPerSecond": "100000000000000",
+      "lockDuration": "7 days"
+    }
+  ],
+  "rewardFunding": {
+    "amount": "1000 wMON",
+    "estimatedDuration": "~115 days"
+  },
+  "deployedAt": "2025-12-27",
+  "transactions": {
+    "deploy": "Contract deployed by 0x862345b87b44E71910e1F48aA4BD58DB600e4BEd",
+    "addPool": "0xf10c328c8614716b85dd4ee40540c540c547983038d51a109304d1acd3271d88",
+    "transferWMON": "0xd206aa86af1133285db64045e6745e2b18112bc698df2d7037f474c673f33f48"
+  }
+}

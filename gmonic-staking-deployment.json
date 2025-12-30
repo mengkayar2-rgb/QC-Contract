@@ -1,0 +1,20 @@
+{
+  "network": "monadMainnet",
+  "timestamp": "2025-12-30T19:14:02.207Z",
+  "contracts": {
+    "GmonicStaking": "0xe7f84191172D345fE14D332effe1e52dc62F5991"
+  },
+  "tokens": {
+    "stakeToken": "0xE60F34d23A15B3bB21a60Db26955002F18ef7777",
+    "rewardToken": "0x8002f04f9BDAE352eA3155B8Da985319c225dc75"
+  },
+  "admin": "0xD0182EB7139dB53194A143a0D64F4B445bfd83bA",
+  "pools": [
+    {
+      "poolId": 0,
+      "name": "Stake gMONIC → Earn gMONIC",
+      "stakingToken": "0xE60F34d23A15B3bB21a60Db26955002F18ef7777",
+      "rewardPerSecond": "0.01"
+    }
+  ]
+}

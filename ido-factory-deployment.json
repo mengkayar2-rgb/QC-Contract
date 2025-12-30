@@ -1,0 +1,14 @@
+{
+  "network": "monadMainnet",
+  "chainId": 143,
+  "deployer": "0x862345b87b44E71910e1F48aA4BD58DB600e4BEd",
+  "timestamp": "2025-12-24T02:32:09.183Z",
+  "contracts": {
+    "IDOFactory": "0x08CE05Ea572d72c2E221DE63bD2f31b550E3Cd88"
+  },
+  "config": {
+    "creationFeeMON": "1.0",
+    "platformFee": "2.5%",
+    "feeRecipient": "0x862345b87b44E71910e1F48aA4BD58DB600e4BEd"
+  }
+}
